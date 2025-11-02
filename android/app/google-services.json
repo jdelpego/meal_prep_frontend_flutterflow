@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "129511930007",
+    "project_id": "mealy-56763",
+    "storage_bucket": "mealy-56763.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:129511930007:android:e0b6851f2db1bfaf28d1d2",
+        "android_client_info": {
+          "package_name": "com.swellapp.mealy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnwV0CBqk1wV5MDf_YnS5Zwh0sxx336wc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
